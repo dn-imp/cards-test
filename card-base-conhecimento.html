@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Base de Conhecimento</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@500;600;700&display=swap');
+
+  :root{
+    --bg-page: transparent;
+    --card-top: #302f36;
+    --card-bottom: #3a3942;
+    --text-main: #ffffff;
+    --text-body: #e9e8ec;
+    --radius: 16px;
+  }
+
+  *{ box-sizing: border-box; }
+
+  html, body{
+    margin: 0;
+    padding: 0;
+    background: var(--bg-page);
+  }
+
+  body{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 12px;
+    font-family: 'Baloo 2', sans-serif;
+  }
+
+  .card{
+    width: 100%;
+    max-width: 420px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+  }
+
+  .card-top{
+    background: var(--card-top);
+    padding: 28px 26px 24px;
+  }
+
+  .card-title{
+    font-family: 'Anton', 'Arial Black', sans-serif;
+    font-weight: 400;
+    font-size: clamp(24px, 5.6vw, 32px);
+    letter-spacing: 0.5px;
+    color: var(--text-main);
+    margin: 0 0 10px;
+    text-transform: uppercase;
+  }
+
+  .card-desc{
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--text-body);
+    margin: 0 0 22px;
+    font-weight: 600;
+  }
+
+  .card-row{
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .card-icon{
+    flex: none;
+    width: 44px;
+    height: 40px;
+    color: var(--text-main);
+  }
+
+  .card-row p{
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--text-body);
+    margin: 4px 0 0;
+    font-weight: 500;
+  }
+
+  .card-bottom{
+    background: var(--card-bottom);
+    padding: 24px 26px 28px;
+  }
+
+  .example-label{
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--text-main);
+    margin: 0 0 10px;
+    text-transform: uppercase;
+  }
+
+  .card-bottom p{
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--text-body);
+    margin: 0;
+    font-weight: 500;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+  <article class="card" aria-label="Card explicativo: Base de Conhecimento">
+    <div class="card-top">
+      <h2 class="card-title">Base de Conhecimento</h2>
+      <p class="card-desc">Organiza fatos, relações e regras para o sistema raciocinar.</p>
+      <div class="card-row">
+        <svg class="card-icon" viewBox="0 0 30 24" fill="none" stroke="currentColor"
+             stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+             aria-hidden="true" focusable="false">
+          <ellipse cx="10" cy="5" rx="7" ry="2.7"/>
+          <path d="M3 5v6c0 1.5 3.13 2.7 7 2.7s7-1.2 7-2.7V5"/>
+          <path d="M3 11v6c0 1.5 3.13 2.7 7 2.7s7-1.2 7-2.7v-6"/>
+          <path d="M17 8.5l5 2.5"/>
+          <path d="M22 11l4 4"/>
+          <circle cx="22" cy="11" r="1.6" fill="currentColor" stroke="none"/>
+          <circle cx="26" cy="15" r="1.6" fill="currentColor" stroke="none"/>
+        </svg>
+        <p>Age dando significado aos registros armazenados.</p>
+      </div>
+    </div>
+    <div class="card-bottom">
+      <h3 class="example-label">Exemplo</h3>
+      <p>Deduz que "Quem compra notebook pode se interessar por acessórios".</p>
+    </div>
+  </article>
+
+</body>
+</html>

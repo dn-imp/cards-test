@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banco de Dados</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Anton&family=Baloo+2:wght@500;600;700&display=swap');
+
+  :root{
+    --bg-page: transparent;
+    --card-top: #302f36;
+    --card-bottom: #3a3942;
+    --text-main: #ffffff;
+    --text-body: #e9e8ec;
+    --radius: 16px;
+  }
+
+  *{ box-sizing: border-box; }
+
+  html, body{
+    margin: 0;
+    padding: 0;
+    background: var(--bg-page);
+  }
+
+  body{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 12px;
+    font-family: 'Baloo 2', sans-serif;
+  }
+
+  .card{
+    width: 100%;
+    max-width: 420px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+  }
+
+  .card-top{
+    background: var(--card-top);
+    padding: 28px 26px 24px;
+  }
+
+  .card-title{
+    font-family: 'Anton', 'Arial Black', sans-serif;
+    font-weight: 400;
+    font-size: clamp(26px, 6vw, 34px);
+    letter-spacing: 0.5px;
+    color: var(--text-main);
+    margin: 0 0 10px;
+    text-transform: uppercase;
+  }
+
+  .card-desc{
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--text-body);
+    margin: 0 0 22px;
+    font-weight: 600;
+  }
+
+  .card-row{
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .card-icon{
+    flex: none;
+    width: 40px;
+    height: 40px;
+    color: var(--text-main);
+  }
+
+  .card-row p{
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--text-body);
+    margin: 4px 0 0;
+    font-weight: 500;
+  }
+
+  .card-bottom{
+    background: var(--card-bottom);
+    padding: 24px 26px 28px;
+  }
+
+  .example-label{
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--text-main);
+    margin: 0 0 10px;
+    text-transform: uppercase;
+  }
+
+  .card-bottom p{
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--text-body);
+    margin: 0;
+    font-weight: 500;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+  <article class="card" aria-label="Card explicativo: Banco de Dados">
+    <div class="card-top">
+      <h2 class="card-title">Banco de Dados</h2>
+      <p class="card-desc">Armazena e recupera registros.</p>
+      <div class="card-row">
+        <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+             aria-hidden="true" focusable="false">
+          <ellipse cx="12" cy="5" rx="8" ry="3"/>
+          <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+          <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/>
+        </svg>
+        <p>Age como a fonte oficial dos acontecimentos.</p>
+      </div>
+    </div>
+    <div class="card-bottom">
+      <h3 class="example-label">Exemplo</h3>
+      <p>Registra que o "Cliente João comprou um notebook".</p>
+    </div>
+  </article>
+
+</body>
+</html>
